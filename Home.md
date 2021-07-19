@@ -1,0 +1,32 @@
+# Bijendra Meel
+Bijendra Meel (born 2001) is an Digital Branding & Personal Branding and Trader. He is an entrepreneur who started his career early at the age of 19. He started his own Company Digital Marketing & Personal Branding and trader, made it a success, and Social media influencer who delivers consistent value on Instagram, LinkedIn, Facebook, Twitter.
+
+[Bijendra Meel](https://www.meelbijendra.com) is one of the youngest CEO's of a tech start-up.
+## Early Life
+Bijendra Meel was born in Rajasthan, India on 2001. Bijendra Meel, the 20-year-old millionaire, hails from a very humble background; born and raised in a simple middle-class family in Rajasthan, With the support of family, He started focusing on work from the age of 16, After finishing school Life with awesome Journey, After passing school, he had prior and external knowledge of Forex Trading. As he progressed from one position to another, his knowledge and knowledge increased with foreign exchange trading. Whilst all his peers where stepping into colleges for pursuing higher education, Bijendra Meel was garnering the insights of market dynamics and mastering financial education with practical experience.
+
+Bijendra Meel thought there was a business opportunity in making the trading process easier. The idea was to make a design platform where no trading experience. He dropped out of Collage at the age 19 to pursue her first business.
+
+Being anardent believer of Kofi Annan’s quote – “Knowledge is power”, Bijendra Meel kept on educating himself and sharpening his skills by closely watching the tips and tricks of the professional traders working day and night in his office. It was only in 2020 that Bijendra Meel had started his Company Forex Signals service, which runs to date. Based on his thorough fundamental analysis of the forex market, Bijendra Meel started providing both free and paid forex trading signals with the highest accuracy. With over 2500 subscribers to date, Bijendra Meel's Forex Signals Service is one of the most trusted and sought for. Using varied mediums like WhatsApp groups, telegram channels and Facebook groups, he had made sure that all subscribers reap the highest benefit of his analytical skills. There has been no looking back for Bijendra Meel since then my Personal Brand, Bijendra Meel, completely & the journey continues.
+## Career Formation of MeelBijendra
+Bijendra Meel's mission is to help brands stand out & connect with audience via emotions using Contextual Content Marketing. We offer services into 4 different categories:
+
+Creative
+Media
+Consulting
+Strategy
+With creative in mind, we would be focusing on storytelling via a small tittle tweet all the way up towards an eye catching TVC.
+
+With media in mind, we would be focusing on getting business results & not just potential reach.
+
+With Strategy in mind, we would deliver manual brains & human touch to the brands & not just some machines working in the background for automations. With that human touch strategy, our goal would be to connect the emotions of people with a particular brand.
+
+With consulting in mind, we would be focusing on how we can train individuals or corporates to 10x their business growth using contextual content marketing, Digital automations which works in the now.
+
+But all of this didn’t happen overnight. It took me 4 long years to reach where I am today & I still feel as if I have only done 1% of the things which I want in my life. We practice Trader, Branding & Marketing Strategies which work in the now for our clients which drives results which are best for them. Bijendra Meel is a Digital Branding Strategist + Digital Marketing & Personal Branding Consultant + Trainer + Keynote Speaker + Social Media Practitioner + Trader ( Stock Market ).
+## Personal Branding Practitioner
+Bijendra Meel is a Digital Branding & Personal Branding and Trader. Social media influencer who delivers consistent value on Instagram, Linkedin, Facebook, Twitter. Bijendra Meel is an initiative for the young generation interested in making more, willing to step forward and be free from financial situations. We provide knowledge based on self-learning, experience, and theoretical implications on the market. In general, trading is considered a business not suitable for everyone, but this is just a hoax which we clear by letting you learn about the strategies that can provide a good profit. We focus on helping you understand markets better & learn to analyze charts on your own & not just sell you a strategy that is not enough on its own. We help you design your trading plan, which is crucial; therefore, you will always have an Entry plan & Exit plan. Being unbiased in the stock Market is a Blessing; always have a Neutral Mindset. A calm mind continuously learns to keep the peace even in a situation of chaos, “RESERVE YOUR CHAOS”.
+
+We make it easier for you by checking out the real – time investing analysis, that too on the trainer’s account, who will let you into his thoughts while they are trading. We provide a view of the world inside a trader’s head. We provide every aspect of trading to give a future to your thoughts rather than just investing and waiting for things to happen; with us, you are ready for your next step based on your last investment outcome. In [Meel Bijendra](https://www.meelbijendra.com), we provide you training on the live trading account, and while you are learning, we cover you with all the strategies and help you lookout for the perfect strategy according to your plans.
+### Personal Life
+We make it easier for you by checking out the real – time investing analysis, that too on the trainer’s account, who will let you into his thoughts while they are trading. We provide a view of the world inside a trader’s head. We provide every aspect of trading to give a future to your thoughts rather than just investing and waiting for things to happen; with us, you are ready for your next step based on your last investment outcome. In [Meel Bijendra](https://www.meelbijendra.com), we provide you training on the live trading account, and while you are learning, we cover you with all the strategies and help you lookout for the perfect strategy according to your plans.
